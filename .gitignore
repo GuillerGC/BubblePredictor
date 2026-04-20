@@ -1,0 +1,18 @@
+# Entornos virtuales
+venv/
+venv_pro/
+env/
+.env
+
+# Directorios de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Directorios generados por ML y herramientas
+mlruns/
+.metaflow/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db

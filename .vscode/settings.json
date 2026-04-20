@@ -1,0 +1,11 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/venv_pro/bin/python",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/venv_pro/lib/python3.12/site-packages"
+    ],
+    "python.analysis.typeCheckingMode": "basic",
+    "python.terminal.activateEnvironment": true,
+    "python.analysis.inlayHints.pytestParameters": true,
+    "python.analysis.reportArgumentType": "none",
+    "editor.formatOnSave": true
+}
